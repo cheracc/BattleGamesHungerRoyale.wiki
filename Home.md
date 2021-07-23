@@ -1,5 +1,7 @@
 # Welcome to the BattleGamesHungerRoyale wiki!
 
+**this is a work in progress and is nowhere near complete**
+
 ## Installation
 Installation is easy - put the plugin .jar in your server /plugins folder, then restart.
 
