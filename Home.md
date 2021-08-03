@@ -1,28 +1,44 @@
-# Welcome to the BattleGamesHungerRoyale wiki!
-
-# **this is a work in progress and is nowhere near complete**
+# Welcome to the BattleGamesHungerRoyale Wiki!
 
 ## Installation
 Installation is easy - put the plugin .jar in your server /plugins folder, then restart.
 
-## Initial Configuration
-Unless you wish to use MySQL to store data (there is no need to do this as there is an internal H2 database, it's just provided for those that already use MySQL for everything else), you can configure everything in-game using the admin GUI menus.
+## Plugin Configuration
+### Default Configuration
+### Admin GUI
+### Configuration Files
+### Database/Storage
 
-The Admin GUI Menus are fairly self explanatory. More information on the specific areas can be found below. Type /bghr to access them. You need either op or the permission "bghr.admin.menu" to access the admin menu.
+## Commands
+### Settings
+### Voting
+### Statistics
 
-## Adding Maps
+## Maps
+### Provided Maps
+### Adding Your Own Map
+### Modifying a Map
+### Tips
 
+## Games
+### Default Games
+### Starting another game
+### Creating a new Game configuration
+### Modifying a Game configuration
+### Modifying the Default Loot Table
+### Adding More Loot Tables
 
-## Configuring a Map
+## Kits
+### Provided Kits
+### Abilities
+### Equipment Sets
+### Creating a new Kit
+### Modifying a Kit
 
-## Configuring a Game
-
-## Creating a New Kit
-
-## Modifying an Existing Kit
-
-## Modifying the Default Loot Table
-
-## Adding More Loot Tables
+## Displays (Scoreboards and Holograms)
+### Placing Holo Displays
+### Modifying Scoreboards
+### Modifying Hologram Text
+### Placeholders
 
 
